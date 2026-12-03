@@ -1,0 +1,1976 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Iranna Koti | Investment Banking &amp; Corporate Valuation Portfolio</title>
+  <meta name="description" content="Executive portfolio of Iranna Koti — Finance Postgraduate (M.Com) &amp; Financial Analysis PGP specializing in Corporate Valuation, DCF Modeling (Oracle Corp. NYSE: ORCL), 3-Statement Models, and Financial Statement Analysis." />
+
+  <!-- Google Fonts: Playfair Display (Editorial Serif), Inter (Clean Sans), JetBrains Mono (Financial Numerals) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Configuration for Institutional Finance Palette & Typography -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              950: '#06101F',
+              900: '#0A192F',
+              800: '#112240',
+              700: '#1D3557',
+            },
+            gold: {
+              600: '#A67F1B',
+              500: '#C59B27',
+              400: '#D8B143',
+              100: '#FBF7EB',
+            },
+            royal: {
+              700: '#1E40AF',
+              600: '#1D4ED8',
+              50: '#EFF6FF',
+            },
+            slatebg: '#F8FAFC',
+            cardborder: '#E2E8F0',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Inter"', 'system-ui', '-apple-system', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          boxShadow: {
+            'institutional': '0 4px 20px -2px rgba(10, 25, 47, 0.06), 0 2px 6px -1px rgba(10, 25, 47, 0.04)',
+            'card-hover': '0 12px 28px -4px rgba(10, 25, 47, 0.12), 0 4px 10px -2px rgba(10, 25, 47, 0.05)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Subtle architectural grid overlay for hero section */
+    .hero-grid-pattern {
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+      background-size: 44px 44px;
+    }
+
+    /* Smooth fade-in reveal animation */
+    .reveal-section {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1), transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal-section.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Custom institutional range slider styling */
+    input[type="range"].fin-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 6px;
+      background: #E2E8F0;
+      border-radius: 999px;
+      outline: none;
+    }
+    input[type="range"].fin-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: #0A192F;
+      border: 2px solid #C59B27;
+      cursor: pointer;
+      box-shadow: 0 2px 6px rgba(10, 25, 47, 0.25);
+      transition: transform 0.15s ease, background-color 0.15s ease;
+    }
+    input[type="range"].fin-slider::-webkit-slider-thumb:hover {
+      transform: scale(1.12);
+      background: #1D4ED8;
+    }
+    input[type="range"].fin-slider::-moz-range-thumb {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: #0A192F;
+      border: 2px solid #C59B27;
+      cursor: pointer;
+      box-shadow: 0 2px 6px rgba(10, 25, 47, 0.25);
+    }
+
+    /* Print-ready resume stylesheet */
+    @media print {
+      body {
+        background: #FFFFFF !important;
+        color: #0A192F !important;
+        font-size: 10.5pt !important;
+      }
+      header,
+      .no-print,
+      #mobile-menu,
+      #toast-container,
+      #dcf-interactive-widget,
+      #recruiter-form-wrapper,
+      footer {
+        display: none !important;
+      }
+      #summary {
+        background: #FFFFFF !important;
+        color: #0A192F !important;
+        padding-top: 0.5rem !important;
+        padding-bottom: 1rem !important;
+        border-bottom: 2px solid #0A192F !important;
+      }
+      #summary h1,
+      #summary h2,
+      #summary p,
+      #summary span {
+        color: #0A192F !important;
+      }
+      .hero-portrait-card {
+        max-width: 150px !important;
+        border: 1.5px solid #0A192F !important;
+        background: #FFFFFF !important;
+        box-shadow: none !important;
+      }
+      .hero-grid-pattern {
+        background-image: none !important;
+      }
+      .reveal-section {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+      section {
+        padding-top: 1.25rem !important;
+        padding-bottom: 1.25rem !important;
+        page-break-inside: avoid;
+      }
+      .shadow-institutional,
+      .shadow-card-hover {
+        box-shadow: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-slatebg text-navy-900 font-sans antialiased selection:bg-gold-500 selection:text-navy-900 overflow-x-hidden">
+
+  <!-- ==================== STICKY TOP NAVIGATION ==================== -->
+  <header class="sticky top-0 z-50 bg-navy-900/95 backdrop-blur-md border-b border-white/10 text-white transition-all">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+        <!-- Brand Monogram & Name -->
+        <a href="#summary" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-10 h-10 rounded-lg bg-navy-800 border border-gold-500/70 flex items-center justify-center font-serif font-bold text-gold-500 text-lg tracking-wider shadow-sm group-hover:bg-gold-500 group-hover:text-navy-900 transition-colors">
+            IK
+          </div>
+          <div class="flex flex-col">
+            <span class="font-semibold tracking-widest text-sm sm:text-base text-white">IRANNA KOTI</span>
+            <span class="font-mono text-[10px] uppercase tracking-widest text-gold-400 hidden sm:block">Corporate Valuation &amp; IB</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center space-x-7 text-sm font-medium text-slate-300" aria-label="Primary Navigation">
+          <a href="#summary" class="hover:text-gold-400 transition-colors py-1">Summary</a>
+          <a href="#competencies" class="hover:text-gold-400 transition-colors py-1">Competencies</a>
+          <a href="#experience" class="hover:text-gold-400 transition-colors py-1">Experience</a>
+          <a href="#case-studies" class="hover:text-gold-400 transition-colors py-1">Oracle DCF &amp; Cases</a>
+          <a href="#education" class="hover:text-gold-400 transition-colors py-1">Education</a>
+          <a href="#contact" class="hover:text-gold-400 transition-colors py-1">Contact</a>
+        </nav>
+
+        <!-- Action Buttons -->
+        <div class="hidden sm:flex items-center gap-3">
+          <button
+            type="button"
+            onclick="window.print()"
+            class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg text-xs font-medium text-slate-200 bg-white/5 hover:bg-white/10 border border-white/15 transition-colors cursor-pointer"
+            title="Print or Save Clean Resume PDF"
+          >
+            <svg class="w-4 h-4 text-gold-400" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6.72 13.829c-.24.03-.48.062-.72.096m.72-.096a42.415 42.415 0 0110.56 0m-10.56 0L6.34 18m10.94-4.171c.24.03.48.062.72.096m-.72-.096L17.66 18m0 0l.229 2.523a1.125 1.125 0 01-1.12 1.227H7.231c-.662 0-1.18-.568-1.12-1.227L6.34 18m11.318 0h1.091A2.25 2.25 0 0021 15.75V9.456c0-1.081-.768-2.015-1.837-2.175a48.055 48.055 0 00-1.913-.247M6.34 18H5.25A2.25 2.25 0 013 15.75V9.456c0-1.081.768-2.015 1.837-2.175a48.041 48.041 0 011.913-.247m10.5 0a48.536 48.536 0 00-10.5 0m10.5 0V3.375c0-.621-.504-1.125-1.125-1.125h-8.25c-.621 0-1.125.504-1.125 1.125v3.659M18 10.5h.008v.008H18V10.5zm-3 0h.008v.008H15V10.5z" />
+            </svg>
+            <span>Print / Save Resume</span>
+          </button>
+
+          <a
+            href="#contact"
+            class="inline-flex items-center gap-2 px-4 py-2 rounded-lg text-xs font-semibold bg-gold-500 hover:bg-gold-400 text-navy-950 shadow-sm transition-colors"
+          >
+            <span>Contact Me</span>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button
+          type="button"
+          id="mobile-menu-btn"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          class="lg:hidden inline-flex items-center justify-center p-2.5 rounded-lg text-slate-300 hover:text-white hover:bg-white/10 focus:outline-none"
+        >
+          <span class="sr-only">Open main menu</span>
+          <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+          </svg>
+          <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Menu -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-navy-800 border-t border-white/10 px-4 pt-3 pb-5 space-y-2">
+      <a href="#summary" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-200 hover:bg-white/10 hover:text-gold-400">Summary</a>
+      <a href="#competencies" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-200 hover:bg-white/10 hover:text-gold-400">Competencies</a>
+      <a href="#experience" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-200 hover:bg-white/10 hover:text-gold-400">Experience</a>
+      <a href="#case-studies" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-200 hover:bg-white/10 hover:text-gold-400">Oracle DCF &amp; Cases</a>
+      <a href="#education" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-200 hover:bg-white/10 hover:text-gold-400">Education</a>
+      <a href="#contact" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-200 hover:bg-white/10 hover:text-gold-400">Contact</a>
+      <div class="pt-3 border-t border-white/10 flex flex-col sm:flex-row gap-2.5">
+        <button
+          type="button"
+          onclick="window.print()"
+          class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg text-xs font-medium text-slate-200 bg-white/10 hover:bg-white/15 border border-white/15"
+        >
+          Print / Save Resume
+        </button>
+        <a
+          href="#contact"
+          class="mobile-nav-link w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg text-xs font-semibold bg-gold-500 text-navy-950"
+        >
+          Contact Me
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION (TWO-COLUMN WITH INTERACTIVE PORTRAIT LOADER) ==================== -->
+  <section id="summary" class="relative bg-navy-900 hero-grid-pattern text-white pt-14 pb-20 sm:pt-20 sm:pb-24 border-b border-navy-800 overflow-hidden">
+    <!-- Subtle radial gold/royal glow -->
+    <div class="pointer-events-none absolute -top-24 right-0 w-96 h-96 rounded-full bg-royal-600/15 blur-3xl"></div>
+    <div class="pointer-events-none absolute bottom-0 left-10 w-80 h-80 rounded-full bg-gold-500/10 blur-3xl"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <!-- Left Column: Executive Summary & CTAs (8 cols) -->
+        <div class="lg:col-span-8">
+          <!-- Status Pill -->
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-navy-800/90 border border-gold-500/40 text-xs sm:text-sm font-medium text-gold-400 mb-6 shadow-sm">
+            <span class="relative flex h-2.5 w-2.5">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-400"></span>
+            </span>
+            <span>Open to Investment Banking &amp; Financial Analyst Opportunities</span>
+          </div>
+
+          <!-- Candidate Name -->
+          <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white leading-tight">
+            Iranna Koti
+          </h1>
+
+          <!-- Role Headline -->
+          <p class="mt-3 text-lg sm:text-xl lg:text-2xl font-medium text-gold-400 tracking-tight">
+            Finance Postgraduate (M.Com) &amp; Financial Analysis PGP <span class="text-slate-400 mx-1">|</span> Corporate Valuation &amp; Deal Execution
+          </p>
+
+          <!-- Executive Summary -->
+          <p class="mt-6 text-base sm:text-lg text-slate-300 leading-relaxed max-w-3xl font-normal">
+            Finance Graduate and Financial Analysis PGP holder specializing in Corporate Valuation. Skilled in 3-Statement Modeling, DCF Valuation (featured: Oracle Corporation NYSE: ORCL — $916.1B EV, 9.72% WACC), Financial Statement Analysis, and Advanced Excel. Detail-oriented professional seeking to support deal execution as an Investment Banking Analyst.
+          </p>
+
+          <!-- Primary CTAs -->
+          <div class="mt-8 flex flex-wrap items-center gap-3.5 no-print">
+            <a
+              href="#case-studies"
+              class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-semibold text-sm shadow-lg shadow-gold-500/15 transition-all"
+            >
+              <span>Explore Oracle DCF &amp; Case Studies</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+              </svg>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/iranna-koti-145175366"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-royal-600 hover:bg-royal-700 text-white font-semibold text-sm border border-royal-600 shadow-sm transition-all"
+            >
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+              </svg>
+              <span>Connect on LinkedIn</span>
+            </a>
+
+            <button
+              type="button"
+              onclick="copyToClipboard('Irannakoti96@gmail.com', 'Email address copied to clipboard')"
+              class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-navy-800 hover:bg-navy-700 text-slate-200 font-medium text-sm border border-white/15 transition-all cursor-pointer"
+            >
+              <svg class="w-4 h-4 text-gold-400" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 17.25v3.375c0 .621-.504 1.125-1.125 1.125h-9.75a1.125 1.125 0 01-1.125-1.125V7.875c0-.621.504-1.125 1.125-1.125H6.75a9.06 9.06 0 011.5.124m7.5 10.376h3.375c.621 0 1.125-.504 1.125-1.125V11.25c0-4.46-3.243-8.161-7.5-8.876a9.06 9.06 0 00-1.5-.124H9.375c-.621 0-1.125.504-1.125 1.125v3.5m7.5 10.375H9.375a1.125 1.125 0 01-1.125-1.125v-9.25m12 6.625v-1.875a3.375 3.375 0 00-3.375-3.375h-1.5a1.125 1.125 0 01-1.125-1.125v-1.5a3.375 3.375 0 00-3.375-3.375H9.75" />
+              </svg>
+              <span class="font-mono text-xs sm:text-sm">Irannakoti96@gmail.com</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Column: Interactive Executive Portrait Card (4 cols) -->
+        <div class="lg:col-span-4 flex justify-center lg:justify-end">
+          <div class="hero-portrait-card relative w-full max-w-[300px] sm:max-w-[320px] rounded-2xl bg-navy-800/90 border border-gold-500/60 p-3 shadow-2xl shadow-black/40">
+            <!-- Hidden File Input for Live Portrait Preview -->
+            <input type="file" id="portrait-file-input" accept="image/*" class="hidden" aria-label="Load Portrait Photo" />
+
+            <!-- Clickable Portrait Frame (Aspect 4:5) -->
+            <div
+              id="portrait-frame"
+              role="button"
+              tabindex="0"
+              title="Click to load your portrait photo (e.g., 1000002284.png)"
+              class="group relative overflow-hidden rounded-xl bg-gradient-to-b from-navy-950 via-navy-900 to-navy-800 aspect-[4/5] border border-gold-500/30 cursor-pointer flex flex-col items-center justify-center text-center select-none"
+            >
+              <!-- Loaded Portrait Image (Hidden until loaded) -->
+              <img
+                id="portrait-preview-img"
+                src=""
+                alt="Iranna Koti — Investment Banking &amp; Corporate Valuation Analyst"
+                class="hidden w-full h-full object-cover object-top"
+              />
+
+              <!-- Refined Dark-Navy Institutional Placeholder -->
+              <div id="portrait-placeholder" class="relative inset-0 flex flex-col items-center justify-center p-6 w-full h-full">
+                <!-- Subtle Portrait Silhouette SVG -->
+                <svg class="w-28 h-28 text-navy-700/80 mb-2" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 12c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm0 2c-3.33 0-10 1.67-10 5v2h20v-2c0-3.33-6.67-5-10-5z" />
+                </svg>
+
+                <!-- Institutional IK Monogram Badge -->
+                <div class="w-14 h-14 -mt-12 mb-4 rounded-xl bg-navy-900/95 border border-gold-500/70 flex items-center justify-center font-serif font-bold text-gold-400 text-2xl tracking-wider shadow-lg">
+                  IK
+                </div>
+
+                <p class="font-serif text-base font-semibold text-white">Executive Portrait</p>
+                <p class="mt-1 font-mono text-[11px] text-gold-400/90 tracking-wide">Click to Load Portrait Photo</p>
+                <p class="mt-1 text-[10px] text-slate-400">Supports PNG / JPG (e.g., 1000002284.png)</p>
+              </div>
+
+              <!-- Overlay Load Photo Button -->
+              <button
+                type="button"
+                id="load-photo-btn"
+                class="no-print absolute bottom-3 right-3 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-navy-950/85 hover:bg-gold-500 text-gold-400 hover:text-navy-950 border border-gold-500/50 text-[11px] font-mono font-semibold backdrop-blur-sm transition-all shadow-md"
+              >
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5m-13.5-9L12 3m0 0l4.5 4.5M12 3v13.5" />
+                </svg>
+                <span>Load Photo</span>
+              </button>
+            </div>
+
+            <!-- Executive Credential Strip -->
+            <div class="mt-3 px-2.5 py-2 rounded-xl bg-navy-950/85 border border-white/10 flex items-center justify-between gap-2">
+              <div>
+                <p class="font-serif text-sm font-bold text-white leading-tight">Iranna Koti</p>
+                <p class="font-mono text-[10px] uppercase tracking-wider text-gold-400 mt-0.5">M.Com &bull; PGP Financial Analysis</p>
+              </div>
+              <span class="inline-flex items-center px-2.5 py-1 rounded-md bg-gold-500/15 border border-gold-500/40 font-mono text-[10px] font-semibold text-gold-400">
+                Bengaluru
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Highlights Bar (4 Executive Credential Cards) -->
+      <div class="mt-12 sm:mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+        <!-- Card 1 -->
+        <div class="rounded-xl bg-navy-800/85 border border-white/10 p-5 backdrop-blur-sm hover:border-gold-500/50 transition-colors">
+          <div class="flex items-center justify-between mb-2">
+            <span class="font-mono text-[11px] uppercase tracking-wider text-gold-400">Postgraduate Degree</span>
+            <span class="font-mono text-xs text-slate-400">2021–2024</span>
+          </div>
+          <h2 class="font-serif text-lg font-semibold text-white">M.Com (Finance)</h2>
+          <p class="mt-1 text-xs sm:text-sm text-slate-300">Corporate &amp; Financial Accounting</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="rounded-xl bg-navy-800/85 border border-white/10 p-5 backdrop-blur-sm hover:border-gold-500/50 transition-colors">
+          <div class="flex items-center justify-between mb-2">
+            <span class="font-mono text-[11px] uppercase tracking-wider text-gold-400">Specialized Program</span>
+            <span class="font-mono text-xs text-slate-400">2025</span>
+          </div>
+          <h2 class="font-serif text-lg font-semibold text-white">PGP in Financial Analysis</h2>
+          <p class="mt-1 text-xs sm:text-sm text-slate-300">Imarticus Learning, Bangalore</p>
+        </div>
+
+        <!-- Card 3: Flagship Oracle DCF Highlight -->
+        <div class="rounded-xl bg-navy-800/85 border border-gold-500/40 p-5 backdrop-blur-sm hover:border-gold-500 transition-colors">
+          <div class="flex items-center justify-between mb-2">
+            <span class="font-mono text-[11px] uppercase tracking-wider text-gold-400">Flagship DCF Model</span>
+            <span class="font-mono text-xs text-emerald-400">NYSE: ORCL</span>
+          </div>
+          <h2 class="font-serif text-lg font-semibold text-white">Oracle Corp. Valuation</h2>
+          <p class="mt-1 font-mono text-xs text-slate-200">$916.1B EV &bull; 9.72% WACC &bull; $275.8/sh</p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="rounded-xl bg-navy-800/85 border border-white/10 p-5 backdrop-blur-sm hover:border-gold-500/50 transition-colors">
+          <div class="flex items-center justify-between mb-2">
+            <span class="font-mono text-[11px] uppercase tracking-wider text-gold-400">Financial Operations</span>
+            <span class="font-mono text-xs text-slate-400">2024–2025</span>
+          </div>
+          <h2 class="font-serif text-lg font-semibold text-white">Industry Experience</h2>
+          <p class="mt-1 text-xs sm:text-sm text-slate-300">US Mortgage Operations &amp; Underwriting Support</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CORE COMPETENCIES & TECHNICAL ARSENAL ==================== -->
+  <section id="competencies" class="py-16 sm:py-24 bg-slatebg border-b border-cardborder reveal-section">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Header -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <span class="font-mono text-xs font-semibold uppercase tracking-widest text-gold-600">Technical &amp; Analytical Arsenal</span>
+          <h2 class="mt-2 font-serif text-3xl sm:text-4xl font-bold text-navy-900">Core Competencies</h2>
+          <p class="mt-2 text-sm sm:text-base text-slate-600 max-w-2xl">
+            Institutional modeling capabilities, financial statement dissection, and structured presentation skills built for corporate finance and deal advisory.
+          </p>
+        </div>
+
+        <!-- Interactive Category Filter Tabs -->
+        <div class="flex flex-wrap gap-2 no-print" role="tablist" aria-label="Competency Categories">
+          <button
+            type="button"
+            data-filter="all"
+            class="comp-filter-btn active px-4 py-2 rounded-lg text-xs font-semibold bg-navy-900 text-white border border-navy-900 shadow-sm transition-all cursor-pointer"
+          >
+            All (7)
+          </button>
+          <button
+            type="button"
+            data-filter="modeling"
+            class="comp-filter-btn px-4 py-2 rounded-lg text-xs font-semibold bg-white text-slate-700 hover:text-navy-900 border border-cardborder hover:border-navy-900/30 transition-all cursor-pointer"
+          >
+            Modeling &amp; Valuation
+          </button>
+          <button
+            type="button"
+            data-filter="tools"
+            class="comp-filter-btn px-4 py-2 rounded-lg text-xs font-semibold bg-white text-slate-700 hover:text-navy-900 border border-cardborder hover:border-navy-900/30 transition-all cursor-pointer"
+          >
+            Excel &amp; Pitch Decks
+          </button>
+          <button
+            type="button"
+            data-filter="soft"
+            class="comp-filter-btn px-4 py-2 rounded-lg text-xs font-semibold bg-white text-slate-700 hover:text-navy-900 border border-cardborder hover:border-navy-900/30 transition-all cursor-pointer"
+          >
+            Operations &amp; Soft Skills
+          </button>
+        </div>
+      </div>
+
+      <!-- Competencies Grid -->
+      <div id="competencies-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- 1. Financial Modeling -->
+        <article data-category="modeling" class="comp-card bg-white rounded-xl border border-cardborder p-6 shadow-institutional hover:shadow-card-hover hover:border-gold-500/60 transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="w-10 h-10 rounded-lg bg-navy-900 text-gold-400 flex items-center justify-center">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 3v11.25A2.25 2.25 0 006 16.5h2.25M3.75 3h-1.5m1.5 0h16.5m0 0h1.5m-1.5 0v11.25A2.25 2.25 0 0118 16.5h-2.25m-7.5 0h7.5m-7.5 0l-1 3m8.5-3l1 3m0 0l.5 1.5m-.5-1.5h-9.5m0 0l-.5 1.5" />
+                </svg>
+              </div>
+              <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-royal-50 text-royal-700 font-medium">Modeling &amp; Valuation</span>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-navy-900">Financial Modeling</h3>
+            <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">
+              Full 3-Statement Modeling — dynamically linking Income Statement, Balance Sheet, and Cash Flow Statement with Revenue Segments, Debt Maturities, Working Capital, and Fixed Asset/PPE schedules (demonstrated across Oracle FY21–FY32E).
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-100 flex flex-wrap gap-1.5 font-mono text-[11px] text-slate-600">
+            <span class="px-2 py-0.5 rounded bg-slate-100">3-Statement Model</span>
+            <span class="px-2 py-0.5 rounded bg-slate-100">Debt &amp; PPE Schedules</span>
+            <span class="px-2 py-0.5 rounded bg-slate-100">NWC Bridge</span>
+          </div>
+        </article>
+
+        <!-- 2. Corporate Valuation -->
+        <article data-category="modeling" class="comp-card bg-white rounded-xl border border-cardborder p-6 shadow-institutional hover:shadow-card-hover hover:border-gold-500/60 transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="w-10 h-10 rounded-lg bg-navy-900 text-gold-400 flex items-center justify-center">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18L9 11.25l4.306 4.307a11.95 11.95 0 015.814-5.519l2.74-1.22m0 0l-5.94-2.28m5.94 2.28l-2.28 5.941" />
+                </svg>
+              </div>
+              <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-royal-50 text-royal-700 font-medium">Modeling &amp; Valuation</span>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-navy-900">Corporate Valuation</h3>
+            <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">
+              Intrinsic and relative valuation methodologies including Unlevered DCF (Mid-Year &amp; End-Year discounting), CAPM WACC (9.72%), Regression &amp; Bottom-Up Beta (1.58 vs. 1.19), Exit EV/EBITDA Multiples, and Trading Comps.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-100 flex flex-wrap gap-1.5 font-mono text-[11px] text-slate-600">
+            <span class="px-2 py-0.5 rounded bg-slate-100">DCF Valuation</span>
+            <span class="px-2 py-0.5 rounded bg-slate-100">CAPM &amp; WACC 9.72%</span>
+            <span class="px-2 py-0.5 rounded bg-slate-100">EV / EBITDA</span>
+          </div>
+        </article>
+
+        <!-- 3. Financial Statement Analysis -->
+        <article data-category="modeling" class="comp-card bg-white rounded-xl border border-cardborder p-6 shadow-institutional hover:shadow-card-hover hover:border-gold-500/60 transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="w-10 h-10 rounded-lg bg-navy-900 text-gold-400 flex items-center justify-center">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m5.231 13.481L15 17.25m-4.5-15H5.625c-.621 0-1.125.504-1.125 1.125v16.5c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9zm3.75 11.625a2.625 2.625 0 11-5.25 0 2.625 2.625 0 015.25 0z" />
+                </svg>
+              </div>
+              <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-royal-50 text-royal-700 font-medium">Modeling &amp; Valuation</span>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-navy-900">Financial Statement Analysis</h3>
+            <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">
+              Dissecting SEC 10-K (FY22–FY26) and Q1 FY27 10-Q filings to normalize GAAP earnings (SBC, restructuring &amp; intangible amortization), assess cash conversion cycles, and track segment organic growth.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-100 flex flex-wrap gap-1.5 font-mono text-[11px] text-slate-600">
+            <span class="px-2 py-0.5 rounded bg-slate-100">SEC 10-K &amp; 10-Q</span>
+            <span class="px-2 py-0.5 rounded bg-slate-100">GAAP Normalization</span>
+          </div>
+        </article>
+
+        <!-- 4. Microsoft Excel (Advanced) -->
+        <article data-category="tools" class="comp-card bg-white rounded-xl border border-cardborder p-6 shadow-institutional hover:shadow-card-hover hover:border-gold-500/60 transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="w-10 h-10 rounded-lg bg-navy-900 text-gold-400 flex items-center justify-center">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3.375 19.5h17.25m-17.25 0a1.125 1.125 0 01-1.125-1.125M3.375 19.5h7.5c.621 0 1.125-.504 1.125-1.125m-9.75 0V5.625m0 12.75v-1.5c0-.621.504-1.125 1.125-1.125m18.375 2.625V5.625m0 12.75c0 .621-.504 1.125-1.125 1.125m1.125-1.125v-1.5c0-.621-.504-1.125-1.125-1.125m0 3.75h-7.5A1.125 1.125 0 0112 18.375m9.75-12.75c0-.621-.504-1.125-1.125-1.125H3.375c-.621 0-1.125.504-1.125 1.125m19.5 0v1.5c0 .621-.504 1.125-1.125 1.125M2.25 5.625v1.5c0 .621.504 1.125 1.125 1.125m0 0h17.25" />
+                </svg>
+              </div>
+              <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-gold-100 text-gold-600 font-medium">Excel &amp; Pitch Decks</span>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-navy-900">Microsoft Excel (Advanced)</h3>
+            <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">
+              Multi-tab institutional workbook architecture utilizing INDEX-MATCH, XNPV, SLOPE/RSQ regressions, Pivot Tables, and dynamic 2-variable Data Tables for sensitivity and scenario analysis.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-100 flex flex-wrap gap-1.5 font-mono text-[11px] text-slate-600">
+            <span class="px-2 py-0.5 rounded bg-slate-100">INDEX-MATCH</span>
+            <span class="px-2 py-0.5 rounded bg-slate-100">Data Tables</span>
+            <span class="px-2 py-0.5 rounded bg-slate-100">XNPV &amp; Regression</span>
+          </div>
+        </article>
+
+        <!-- 5. Microsoft PowerPoint -->
+        <article data-category="tools" class="comp-card bg-white rounded-xl border border-cardborder p-6 shadow-institutional hover:shadow-card-hover hover:border-gold-500/60 transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="w-10 h-10 rounded-lg bg-navy-900 text-gold-400 flex items-center justify-center">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M7.5 14.25v2.25m3-4.5v4.5m3-6.75v6.75m3-9v9M6 20.25h12A2.25 2.25 0 0020.25 18V6A2.25 2.25 0 0018 3.75H6A2.25 2.25 0 003.75 6v12A2.25 2.25 0 006 20.25z" />
+                </svg>
+              </div>
+              <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-gold-100 text-gold-600 font-medium">Excel &amp; Pitch Decks</span>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-navy-900">Microsoft PowerPoint</h3>
+            <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">
+              Investment banking pitch deck creation, M&amp;A case study presentations, valuation football-field summaries, and executive slide formatting with institutional visual clarity.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-100 flex flex-wrap gap-1.5 font-mono text-[11px] text-slate-600">
+            <span class="px-2 py-0.5 rounded bg-slate-100">IB Pitch Decks</span>
+            <span class="px-2 py-0.5 rounded bg-slate-100">Executive Formatting</span>
+          </div>
+        </article>
+
+        <!-- 6. Analytical Thinking -->
+        <article data-category="soft" class="comp-card bg-white rounded-xl border border-cardborder p-6 shadow-institutional hover:shadow-card-hover hover:border-gold-500/60 transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="w-10 h-10 rounded-lg bg-navy-900 text-gold-400 flex items-center justify-center">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 18v-5.25m0 0a6.01 6.01 0 001.5-.189m-1.5.189a6.01 6.01 0 01-1.5-.189m3.75 7.478a12.06 12.06 0 01-4.5 0m3.75 2.383a14.406 14.406 0 01-3 0M14.25 18v-.192c0-.983.658-1.823 1.508-2.316a7.5 7.5 0 10-7.517 0c.85.493 1.509 1.333 1.509 2.316V18" />
+                </svg>
+              </div>
+              <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 font-medium">Operations &amp; Soft Skills</span>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-navy-900">Analytical Thinking</h3>
+            <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">
+              Synthesizing complex financial datasets and underwriting files to uncover underlying operating trends, risk indicators, and coherent investment narratives.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-100 flex flex-wrap gap-1.5 font-mono text-[11px] text-slate-600">
+            <span class="px-2 py-0.5 rounded bg-slate-100">Trend Synthesis</span>
+            <span class="px-2 py-0.5 rounded bg-slate-100">Due Diligence</span>
+          </div>
+        </article>
+
+        <!-- 7. Business Communication -->
+        <article data-category="soft" class="comp-card bg-white rounded-xl border border-cardborder p-6 shadow-institutional hover:shadow-card-hover hover:border-gold-500/60 transition-all flex flex-col justify-between md:col-span-2 lg:col-span-1">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="w-10 h-10 rounded-lg bg-navy-900 text-gold-400 flex items-center justify-center">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M20.25 8.511c.884.284 1.5 1.128 1.5 2.097v4.286c0 1.136-.847 2.1-1.98 2.193-.34.027-.68.052-1.02.072v3.091l-3-3c-1.354 0-2.694-.055-4.02-.163a2.115 2.115 0 01-.825-.242m9.345-8.334a2.126 2.126 0 00-.476-.095 48.64 48.64 0 00-8.048 0c-1.131.094-1.976 1.057-1.976 2.192v4.286c0 .837.46 1.58 1.155 1.951m9.345-8.334V6.637c0-1.621-1.152-3.026-2.76-3.235A48.455 48.455 0 0011.25 3c-2.115 0-4.198.137-6.24.402-1.608.209-2.76 1.614-2.76 3.235v6.226c0 1.621 1.152 3.026 2.76 3.235.577.075 1.157.14 1.74.194V21l4.155-4.155" />
+                </svg>
+              </div>
+              <span class="font-mono text-[11px] px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 font-medium">Operations &amp; Soft Skills</span>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-navy-900">Business Communication</h3>
+            <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">
+              Clear, concise, and professional stakeholder communication across cross-functional underwriting teams, deal groups, and senior management.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-100 flex flex-wrap gap-1.5 font-mono text-[11px] text-slate-600">
+            <span class="px-2 py-0.5 rounded bg-slate-100">Stakeholder Alignment</span>
+            <span class="px-2 py-0.5 rounded bg-slate-100">Executive Reporting</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== WORK EXPERIENCE ==================== -->
+  <section id="experience" class="py-16 sm:py-24 bg-white border-b border-cardborder reveal-section">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-10">
+        <span class="font-mono text-xs font-semibold uppercase tracking-widest text-gold-600">Professional Track Record</span>
+        <h2 class="mt-2 font-serif text-3xl sm:text-4xl font-bold text-navy-900">Work Experience</h2>
+      </div>
+
+      <!-- Institutional Experience Card -->
+      <div class="relative rounded-2xl bg-slatebg border border-cardborder p-6 sm:p-8 lg:p-10 shadow-institutional">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 border-b border-cardborder">
+          <div>
+            <div class="inline-flex items-center gap-2 font-mono text-xs font-semibold text-royal-600 uppercase tracking-wider mb-1.5">
+              <span>Financial &amp; Credit Operations</span>
+            </div>
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-navy-900">
+              Junior Analyst – US Mortgage Operations
+            </h3>
+            <p class="mt-1 text-base sm:text-lg font-medium text-slate-700">
+              Stellar Innovations Pvt. Ltd. <span class="text-slate-400 mx-1.5">&bull;</span> <span class="text-slate-600">Bangalore, India</span>
+            </p>
+          </div>
+
+          <div class="self-start lg:self-center">
+            <span class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-navy-900 text-gold-400 font-mono text-xs sm:text-sm font-semibold tracking-wide shadow-sm">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5" />
+              </svg>
+              <span>May 2024 – March 2025</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- Key Responsibilities -->
+        <div class="mt-6 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-8 space-y-4">
+            <h4 class="font-mono text-xs uppercase tracking-wider text-slate-500 font-semibold">Key Responsibilities &amp; Execution</h4>
+            <ul class="space-y-3.5 text-sm sm:text-base text-slate-700 leading-relaxed">
+              <li class="flex items-start gap-3.5">
+                <span class="mt-1.5 w-2 h-2 rounded-full bg-gold-500 shrink-0"></span>
+                <span>Reviewed residential loan documents for regulatory accuracy, compliance, and completeness across US mortgage origination workflows.</span>
+              </li>
+              <li class="flex items-start gap-3.5">
+                <span class="mt-1.5 w-2 h-2 rounded-full bg-gold-500 shrink-0"></span>
+                <span>Supported the underwriting team with thorough file verification, income/asset documentation checks, and risk-focused due diligence.</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Transferable Deal-Execution Value Box -->
+          <div class="lg:col-span-4 rounded-xl bg-white border border-cardborder p-5">
+            <span class="font-mono text-[11px] uppercase tracking-wider text-gold-600 font-semibold">Deal-Execution Relevance</span>
+            <p class="mt-2 text-xs sm:text-sm text-slate-600 leading-relaxed">
+              Built institutional discipline in high-precision financial document auditing, credit risk verification, and turnaround-critical underwriting support—directly transferable to virtual data room (VDR) due diligence and transaction execution.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PROJECTS & ANALYTICAL SHOWCASE ==================== -->
+  <section id="case-studies" class="py-16 sm:py-24 bg-slatebg border-b border-cardborder reveal-section">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-10">
+        <span class="font-mono text-xs font-semibold uppercase tracking-widest text-gold-600">Applied Corporate Finance &amp; Research</span>
+        <h2 class="mt-2 font-serif text-3xl sm:text-4xl font-bold text-navy-900">Projects &amp; Analytical Showcase</h2>
+        <p class="mt-2 text-sm sm:text-base text-slate-600 max-w-2xl">
+          Flagship Oracle Corporation (NYSE: ORCL) 3-Statement &amp; DCF valuation model built from SEC 10-K/10-Q filings, empirical brand value research, and an interactive sensitivity engine.
+        </p>
+      </div>
+
+      <!-- Two Project Cards -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 mb-12">
+        <!-- Card 1 (7 cols): Flagship Oracle Corporation 3-Statement & DCF Valuation -->
+        <article class="lg:col-span-7 bg-white rounded-2xl border border-gold-500/40 p-6 sm:p-8 shadow-institutional hover:shadow-card-hover transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+              <span class="font-mono text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-md bg-navy-900 text-gold-400">
+                Flagship Valuation &bull; NYSE: ORCL
+              </span>
+              <span class="font-mono text-xs text-slate-500">Valuation Date: Nov 21, 2026</span>
+            </div>
+            <h3 class="font-serif text-2xl font-bold text-navy-900">
+              Oracle Corporation — 3-Statement &amp; DCF Valuation Model
+            </h3>
+            <p class="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed">
+              Constructed a 10-tab integrated financial model (FY21–FY32E) from SEC 10-K (FY22–FY26) and Q1 FY27 10-Q filings, linking Cloud/Software revenue segments, debt maturities, PPE/CapEx schedules, CAPM WACC (9.72%), and an Exit EV/EBITDA DCF valuation.
+            </p>
+
+            <!-- 4-Metric Executive Callout Grid -->
+            <div class="mt-5 grid grid-cols-2 sm:grid-cols-4 gap-3">
+              <div class="rounded-lg bg-slatebg border border-cardborder p-3">
+                <span class="block font-mono text-[10px] uppercase tracking-wider text-slate-500">Enterprise Value</span>
+                <span class="mt-0.5 block font-mono text-base font-bold text-navy-900">$916.1B</span>
+              </div>
+              <div class="rounded-lg bg-slatebg border border-cardborder p-3">
+                <span class="block font-mono text-[10px] uppercase tracking-wider text-slate-500">WACC (CAPM)</span>
+                <span class="mt-0.5 block font-mono text-base font-bold text-royal-700">9.72%</span>
+              </div>
+              <div class="rounded-lg bg-gold-100 border border-gold-500/40 p-3">
+                <span class="block font-mono text-[10px] uppercase tracking-wider text-gold-600">Implied Price</span>
+                <span class="mt-0.5 block font-mono text-base font-bold text-navy-950">$275.8</span>
+              </div>
+              <div class="rounded-lg bg-slatebg border border-cardborder p-3">
+                <span class="block font-mono text-[10px] uppercase tracking-wider text-slate-500">Exit Multiple</span>
+                <span class="mt-0.5 block font-mono text-base font-bold text-navy-900">20.0x</span>
+              </div>
+            </div>
+
+            <!-- Analytical Insight Note -->
+            <div class="mt-4 rounded-xl bg-navy-900/5 border border-navy-900/10 p-3.5 text-xs text-slate-700 leading-relaxed">
+              <strong class="text-navy-900">Analytical Insight:</strong> Oracle&rsquo;s Cloud (IaaS+SaaS) segment scaled from $8.9B (FY21) to $34.0B (FY26, +37% organic; +61% in Q1 FY27), driving an intensive AI/Cloud data-center CapEx cycle ($56.6B–$113.8B/yr projected). Because heavy near-term CapEx keeps explicit FCFF negative through FY32E, the <strong class="text-navy-900">20.0x LTM Industry EV/EBITDA Exit Multiple</strong> provides the institutional benchmark ($193.6–$276.0 range vs. $225.78 CMP &rarr; <span class="font-mono font-semibold text-royal-700">Hold</span>).
+            </div>
+          </div>
+
+          <div class="mt-6 pt-5 border-t border-slate-100">
+            <span class="block font-mono text-[11px] uppercase tracking-wider text-slate-400 mb-2.5">Model Architecture (10 Tabs)</span>
+            <div class="flex flex-wrap gap-2 font-mono text-xs">
+              <span class="px-2.5 py-1 rounded-md bg-slatebg border border-cardborder text-navy-900">Revenue Segments</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatebg border border-cardborder text-navy-900">3-Statement (IS/BS/CFS)</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatebg border border-cardborder text-navy-900">Debt &amp; PPE Schedules</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatebg border border-cardborder text-navy-900">Beta &amp; WACC</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatebg border border-cardborder text-navy-900">DCF Sensitivity</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 (5 cols): Academic Research Project — Brand Image & Social Media Marketing -->
+        <article class="lg:col-span-5 bg-white rounded-2xl border border-cardborder p-6 sm:p-8 shadow-institutional hover:shadow-card-hover transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="font-mono text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-md bg-royal-50 text-royal-700 border border-royal-600/20">
+                Academic Research Project
+              </span>
+              <span class="font-mono text-xs text-slate-400">Empirical Study</span>
+            </div>
+            <h3 class="font-serif text-2xl font-bold text-navy-900">
+              Brand Image &amp; Social Media Marketing
+            </h3>
+            <p class="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed">
+              Conducted a structured study on <em>&ldquo;Improving Brand Image with Social Media Marketing,&rdquo;</em> analyzing consumer engagement trends and brand perception metrics to evaluate digital impact on intangible brand value and customer equity.
+            </p>
+            <div class="mt-5 rounded-xl bg-slatebg border border-cardborder p-4 space-y-2 text-xs sm:text-sm text-slate-600">
+              <div class="flex items-start gap-2.5">
+                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-royal-600 shrink-0"></span>
+                <span>Evaluated quantitative consumer engagement and digital brand recall drivers.</span>
+              </div>
+              <div class="flex items-start gap-2.5">
+                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-royal-600 shrink-0"></span>
+                <span>Connected brand equity positioning to long-term customer retention and intangible asset value.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-6 pt-5 border-t border-slate-100">
+            <span class="block font-mono text-[11px] uppercase tracking-wider text-slate-400 mb-2.5">Research Focus Areas</span>
+            <div class="flex flex-wrap gap-2 font-mono text-xs">
+              <span class="px-2.5 py-1 rounded-md bg-slatebg border border-cardborder text-navy-900">Consumer Engagement</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatebg border border-cardborder text-navy-900">Brand Equity Drivers</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatebg border border-cardborder text-navy-900">Quantitative Analysis</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- INTERACTIVE FEATURE: ORACLE CORPORATION (NYSE: ORCL) LIVE DCF ENGINE -->
+      <div id="dcf-interactive-widget" class="rounded-2xl bg-white border border-cardborder shadow-institutional overflow-hidden no-print">
+        <!-- Widget Header Bar -->
+        <div class="bg-navy-900 px-6 py-5 sm:px-8 flex flex-col lg:flex-row lg:items-center justify-between gap-4 border-b border-navy-800">
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="inline-block w-2.5 h-2.5 rounded-full bg-gold-500"></span>
+              <span class="font-mono text-xs uppercase tracking-widest text-gold-400 font-semibold">Live Valuation Model &bull; Oracle Corporation (NYSE: ORCL)</span>
+            </div>
+            <h3 class="mt-1 font-serif text-xl sm:text-2xl font-bold text-white">
+              Interactive DCF Engine: WACC vs. Exit EV/EBITDA Sensitivity
+            </h3>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2.5">
+            <!-- Mid-Year / End-Year Discounting Toggle -->
+            <div class="inline-flex rounded-lg bg-navy-800 p-1 border border-white/15 font-mono text-xs">
+              <button type="button" id="disc-mid-btn" class="px-3 py-1.5 rounded-md bg-gold-500 text-navy-950 font-semibold transition-colors cursor-pointer">Mid-Year</button>
+              <button type="button" id="disc-end-btn" class="px-3 py-1.5 rounded-md text-slate-300 hover:text-white transition-colors cursor-pointer">End-Year</button>
+            </div>
+
+            <button
+              type="button"
+              id="reset-dcf-btn"
+              class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-white/10 hover:bg-white/15 text-xs font-mono text-slate-200 border border-white/15 transition-colors cursor-pointer"
+            >
+              <svg class="w-3.5 h-3.5 text-gold-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99" />
+              </svg>
+              <span>Reset Oracle Base</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Widget Sub-Navigation Tabs -->
+        <div class="bg-slatebg px-6 sm:px-8 pt-3 border-b border-cardborder flex flex-wrap gap-2" role="tablist" aria-label="Oracle DCF Model Views">
+          <button type="button" data-dcf-tab="sensitivity" class="dcf-tab-btn px-4 py-2.5 text-xs font-mono font-semibold border-b-2 border-navy-900 text-navy-900 cursor-pointer">
+            1. Sensitivity Matrix
+          </button>
+          <button type="button" data-dcf-tab="wacc" class="dcf-tab-btn px-4 py-2.5 text-xs font-mono font-semibold border-b-2 border-transparent text-slate-500 hover:text-navy-900 cursor-pointer">
+            2. WACC &amp; Capital Structure
+          </button>
+          <button type="button" data-dcf-tab="fcff" class="dcf-tab-btn px-4 py-2.5 text-xs font-mono font-semibold border-b-2 border-transparent text-slate-500 hover:text-navy-900 cursor-pointer">
+            3. Explicit FCFF Forecast (FY27–FY32E)
+          </button>
+        </div>
+
+        <!-- TAB 1: SENSITIVITY MATRIX & LIVE SLIDERS -->
+        <div id="dcf-panel-sensitivity" class="dcf-tab-panel p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <!-- Left Column: Oracle Model Assumptions (4 cols) -->
+          <div class="lg:col-span-4 space-y-5 bg-slatebg rounded-xl border border-cardborder p-5 sm:p-6">
+            <div>
+              <h4 class="font-mono text-xs uppercase tracking-wider text-navy-900 font-bold">Oracle Valuation Drivers</h4>
+              <p class="mt-1 text-xs text-slate-500">Base inputs from Iranna&rsquo;s Oracle DCF model (in $M, except per share). Adjust sliders to stress-test implied equity value.</p>
+            </div>
+
+            <!-- Slider 1: Center WACC -->
+            <div>
+              <div class="flex items-center justify-between text-xs sm:text-sm mb-2">
+                <label for="slider-wacc" class="font-medium text-slate-700">Center WACC (%)</label>
+                <span id="val-wacc" class="font-mono font-bold text-royal-700 bg-royal-50 px-2.5 py-0.5 rounded border border-royal-600/20">9.72%</span>
+              </div>
+              <input type="range" id="slider-wacc" class="fin-slider" min="7.72" max="11.72" step="0.25" value="9.72" />
+              <div class="flex justify-between font-mono text-[10px] text-slate-400 mt-1">
+                <span>7.72%</span>
+                <span>9.72%</span>
+                <span>11.72%</span>
+              </div>
+            </div>
+
+            <!-- Slider 2: Center Exit EV/EBITDA Multiple -->
+            <div>
+              <div class="flex items-center justify-between text-xs sm:text-sm mb-2">
+                <label for="slider-mult" class="font-medium text-slate-700">Exit EV/EBITDA Multiple</label>
+                <span id="val-mult" class="font-mono font-bold text-gold-600 bg-gold-100 px-2.5 py-0.5 rounded border border-gold-500/30">20.0x</span>
+              </div>
+              <input type="range" id="slider-mult" class="fin-slider" min="12" max="26" step="0.5" value="20" />
+              <div class="flex justify-between font-mono text-[10px] text-slate-400 mt-1">
+                <span>12.0x</span>
+                <span>20.0x</span>
+                <span>26.0x</span>
+              </div>
+            </div>
+
+            <!-- Slider 3: Terminal Year (FY32E) EBITDA -->
+            <div>
+              <div class="flex items-center justify-between text-xs sm:text-sm mb-2">
+                <label for="slider-ebitda" class="font-medium text-slate-700">FY32E Terminal EBITDA ($M)</label>
+                <span id="val-ebitda" class="font-mono font-bold text-navy-900 bg-white px-2.5 py-0.5 rounded border border-cardborder">$90,384</span>
+              </div>
+              <input type="range" id="slider-ebitda" class="fin-slider" min="70000" max="120000" step="1000" value="90384" />
+              <div class="flex justify-between font-mono text-[10px] text-slate-400 mt-1">
+                <span>$70,000</span>
+                <span>$90,384</span>
+                <span>$120,000</span>
+              </div>
+            </div>
+
+            <!-- Fixed EV-to-Equity Bridge Summary -->
+            <div class="pt-4 border-t border-cardborder space-y-1.5 font-mono text-xs text-slate-600">
+              <div class="flex justify-between"><span>(-) Gross Debt &amp; Equiv.:</span><span class="text-navy-900 font-semibold">$125,337M</span></div>
+              <div class="flex justify-between"><span>(+) Cash &amp; STI:</span><span class="text-emerald-700 font-semibold">$37,077M</span></div>
+              <div class="flex justify-between"><span>(-) Non-Controlling Int.:</span><span class="text-navy-900 font-semibold">$548M</span></div>
+              <div class="flex justify-between"><span>Diluted Shares O/S:</span><span class="text-navy-900 font-semibold">3,000M</span></div>
+              <div class="flex justify-between"><span>CMP (May 29, 2026):</span><span class="text-royal-700 font-semibold">$225.78</span></div>
+            </div>
+          </div>
+
+          <!-- Right Column: KPI Summary Strip + 5x5 Sensitivity Data Table (8 cols) -->
+          <div class="lg:col-span-8 space-y-6">
+            <!-- Base Case KPI Summary -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+              <div class="rounded-xl bg-navy-900 text-white p-4 border border-navy-800">
+                <span class="block font-mono text-[10px] uppercase tracking-wider text-gold-400">Implied Share Price</span>
+                <span id="kpi-price" class="mt-1 block font-mono text-2xl font-bold text-white">$275.8</span>
+                <span id="kpi-upside" class="text-[11px] font-mono text-emerald-400">+22.1% vs. $225.78</span>
+              </div>
+              <div class="rounded-xl bg-slatebg p-4 border border-cardborder">
+                <span class="block font-mono text-[10px] uppercase tracking-wider text-slate-500">Enterprise Value</span>
+                <span id="kpi-ev" class="mt-1 block font-mono text-xl font-bold text-navy-900">$916.1B</span>
+                <span id="kpi-pv-fcff" class="text-[11px] font-mono text-slate-500">PV FCFF: -$166.5B</span>
+              </div>
+              <div class="rounded-xl bg-slatebg p-4 border border-cardborder">
+                <span class="block font-mono text-[10px] uppercase tracking-wider text-slate-500">Equity Value</span>
+                <span id="kpi-eq" class="mt-1 block font-mono text-xl font-bold text-navy-900">$827.3B</span>
+                <span class="text-[11px] font-mono text-slate-500">3,000M Diluted Sh.</span>
+              </div>
+              <div class="rounded-xl bg-slatebg p-4 border border-cardborder">
+                <span class="block font-mono text-[10px] uppercase tracking-wider text-slate-500">PV of Terminal Value</span>
+                <span id="kpi-pv-tv" class="mt-1 block font-mono text-xl font-bold text-navy-900">$1,082.6B</span>
+                <span id="kpi-tv-raw" class="text-[11px] font-mono text-gold-600">TV: $1,807.7B</span>
+              </div>
+            </div>
+
+            <!-- Excel-style Sensitivity Matrix -->
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+                <span class="font-mono text-xs font-semibold text-navy-900">
+                  Implied Share Price ($/sh) Sensitivity: Exit EV/EBITDA Multiple vs. WACC
+                </span>
+                <span class="inline-flex items-center gap-3 font-mono text-[11px] text-slate-500">
+                  <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-sm bg-gold-100 border border-gold-500 inline-block"></span>Base</span>
+                  <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-sm bg-emerald-50 border border-emerald-300 inline-block"></span>&gt; CMP</span>
+                  <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-sm bg-rose-50 border border-rose-200 inline-block"></span>&lt; CMP</span>
+                </span>
+              </div>
+
+              <div class="overflow-x-auto rounded-xl border border-cardborder">
+                <table class="w-full text-right border-collapse font-mono text-xs sm:text-sm" aria-label="Oracle DCF Sensitivity Data Table">
+                  <thead>
+                    <tr class="bg-navy-900 text-white">
+                      <th class="py-3 px-3 text-left font-semibold border-r border-navy-700 text-[11px] uppercase tracking-wider text-gold-400">
+                        Mult \ WACC
+                      </th>
+                      <th id="th-w-0" class="py-3 px-3 font-semibold border-r border-navy-800">8.72%</th>
+                      <th id="th-w-1" class="py-3 px-3 font-semibold border-r border-navy-800">9.22%</th>
+                      <th id="th-w-2" class="py-3 px-3 font-semibold border-r border-navy-800 bg-navy-800 text-gold-400">9.72%</th>
+                      <th id="th-w-3" class="py-3 px-3 font-semibold border-r border-navy-800">10.22%</th>
+                      <th id="th-w-4" class="py-3 px-3 font-semibold">10.72%</th>
+                    </tr>
+                  </thead>
+                  <tbody id="dcf-matrix-body" class="divide-y divide-cardborder bg-white">
+                    <!-- Dynamically populated by JavaScript -->
+                  </tbody>
+                </table>
+              </div>
+              <p class="mt-2.5 font-mono text-[11px] text-slate-500">
+                Bridge: Equity Value = PV(Explicit FCFF FY27–FY32E) + PV(FY32E EBITDA &times; Exit Multiple) &minus; Debt ($125.3B) + Cash ($37.1B) &minus; NCI ($0.5B).
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 2: WACC & CAPITAL STRUCTURE -->
+        <div id="dcf-panel-wacc" class="dcf-tab-panel hidden p-6 sm:p-8 space-y-6">
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+            <!-- Cost of Equity (CAPM) -->
+            <div class="rounded-xl bg-slatebg border border-cardborder p-5">
+              <span class="font-mono text-[11px] uppercase tracking-wider text-royal-600 font-semibold">Cost of Equity (CAPM)</span>
+              <div class="mt-3 space-y-2 text-xs sm:text-sm">
+                <div class="flex justify-between"><span class="text-slate-600">Risk-Free Rate (10Y UST)</span><span class="font-mono font-semibold text-navy-900">4.25%</span></div>
+                <div class="flex justify-between"><span class="text-slate-600">Regression Beta (Active)</span><span class="font-mono font-semibold text-navy-900">1.58</span></div>
+                <div class="flex justify-between"><span class="text-slate-600">US Equity Risk Premium</span><span class="font-mono font-semibold text-navy-900">4.42%</span></div>
+                <div class="pt-2 border-t border-cardborder flex justify-between font-bold text-navy-900">
+                  <span>Cost of Equity (Ke)</span><span class="font-mono text-royal-700">11.24%</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Cost of Debt -->
+            <div class="rounded-xl bg-slatebg border border-cardborder p-5">
+              <span class="font-mono text-[11px] uppercase tracking-wider text-gold-600 font-semibold">After-Tax Cost of Debt</span>
+              <div class="mt-3 space-y-2 text-xs sm:text-sm">
+                <div class="flex justify-between"><span class="text-slate-600">Weighted Avg Borrowing Rate</span><span class="font-mono font-semibold text-navy-900">4.83%</span></div>
+                <div class="flex justify-between"><span class="text-slate-600">US Statutory Tax Rate</span><span class="font-mono font-semibold text-navy-900">21.0%</span></div>
+                <div class="flex justify-between"><span class="text-slate-600">Credit Rating (Moody&rsquo;s/S&amp;P)</span><span class="font-mono font-semibold text-navy-900">Baa2 / BBB</span></div>
+                <div class="pt-2 border-t border-cardborder flex justify-between font-bold text-navy-900">
+                  <span>After-Tax Cost of Debt (Kd)</span><span class="font-mono text-gold-600">3.81%</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Capital Structure & Final WACC -->
+            <div class="rounded-xl bg-navy-900 text-white border border-navy-800 p-5">
+              <span class="font-mono text-[11px] uppercase tracking-wider text-gold-400 font-semibold">Weighted Average Cost of Capital</span>
+              <div class="mt-3 space-y-2 text-xs sm:text-sm">
+                <div class="flex justify-between"><span class="text-slate-300">Equity Weight ($447.4B Avg)</span><span class="font-mono font-semibold">79.4% &times; 11.24%</span></div>
+                <div class="flex justify-between"><span class="text-slate-300">Debt Weight ($115.8B Avg)</span><span class="font-mono font-semibold">20.6% &times; 3.81%</span></div>
+                <div class="flex justify-between"><span class="text-slate-300">Bottom-Up Relevered Beta</span><span class="font-mono font-semibold text-slate-300">1.19 (Ref.)</span></div>
+                <div class="pt-2 border-t border-white/15 flex justify-between font-bold text-base">
+                  <span class="text-gold-400">Active Model WACC</span><span class="font-mono text-gold-400">9.72%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Peer Group Beta Comparison Table -->
+          <div>
+            <h4 class="font-mono text-xs font-semibold uppercase tracking-wider text-navy-900 mb-3">
+              Peer Group Unlevered Beta Analysis (Weekly Returns vs. S&amp;P 500, 2023–2026)
+            </h4>
+            <div class="overflow-x-auto rounded-xl border border-cardborder">
+              <table class="w-full text-right border-collapse font-mono text-xs sm:text-sm">
+                <thead>
+                  <tr class="bg-navy-900 text-white">
+                    <th class="py-2.5 px-4 text-left">Company</th>
+                    <th class="py-2.5 px-4">Levered Beta</th>
+                    <th class="py-2.5 px-4">Avg Debt ($M)</th>
+                    <th class="py-2.5 px-4">Avg Mkt Cap ($M)</th>
+                    <th class="py-2.5 px-4">Debt / Equity</th>
+                    <th class="py-2.5 px-4">Unlevered Beta</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-cardborder bg-white">
+                  <tr>
+                    <td class="py-2.5 px-4 text-left font-sans font-medium text-navy-900">Microsoft Corporation (MSFT)</td>
+                    <td class="py-2.5 px-4">1.07</td>
+                    <td class="py-2.5 px-4">$64,709</td>
+                    <td class="py-2.5 px-4">$3,206,570</td>
+                    <td class="py-2.5 px-4">2.0%</td>
+                    <td class="py-2.5 px-4 font-semibold">1.05</td>
+                  </tr>
+                  <tr class="bg-slatebg/50">
+                    <td class="py-2.5 px-4 text-left font-sans font-medium text-navy-900">SAP SE (SAP)</td>
+                    <td class="py-2.5 px-4">0.87</td>
+                    <td class="py-2.5 px-4">$11,167</td>
+                    <td class="py-2.5 px-4">$265,821</td>
+                    <td class="py-2.5 px-4">4.2%</td>
+                    <td class="py-2.5 px-4 font-semibold">0.85</td>
+                  </tr>
+                  <tr>
+                    <td class="py-2.5 px-4 text-left font-sans font-medium text-navy-900">Salesforce, Inc. (CRM)</td>
+                    <td class="py-2.5 px-4">1.10</td>
+                    <td class="py-2.5 px-4">$11,433</td>
+                    <td class="py-2.5 px-4">$222,410</td>
+                    <td class="py-2.5 px-4">5.1%</td>
+                    <td class="py-2.5 px-4 font-semibold">1.06</td>
+                  </tr>
+                  <tr class="bg-slatebg/50">
+                    <td class="py-2.5 px-4 text-left font-sans font-medium text-navy-900">Alphabet Inc. (GOOGL)</td>
+                    <td class="py-2.5 px-4">1.04</td>
+                    <td class="py-2.5 px-4">$11,250</td>
+                    <td class="py-2.5 px-4">$241,939</td>
+                    <td class="py-2.5 px-4">4.7%</td>
+                    <td class="py-2.5 px-4 font-semibold">1.01</td>
+                  </tr>
+                  <tr class="bg-gold-100/70 font-bold text-navy-950">
+                    <td class="py-2.5 px-4 text-left font-sans">Oracle Corporation (Target)</td>
+                    <td class="py-2.5 px-4">1.58</td>
+                    <td class="py-2.5 px-4">$115,815</td>
+                    <td class="py-2.5 px-4">$447,430</td>
+                    <td class="py-2.5 px-4">25.9%</td>
+                    <td class="py-2.5 px-4">Sector Avg: 0.99</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 3: EXPLICIT FCFF FORECAST (FY27–FY32E) -->
+        <div id="dcf-panel-fcff" class="dcf-tab-panel hidden p-6 sm:p-8 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h4 class="font-mono text-xs font-semibold uppercase tracking-wider text-navy-900">
+                Oracle Corporation — Explicit Unlevered Free Cash Flow (FCFF) Schedule ($ in Millions)
+              </h4>
+              <p class="text-xs text-slate-500 mt-0.5">Management guidance 16% revenue CAGR; statutory tax rate 21.0%; SBC not added back to FCFF.</p>
+            </div>
+            <span class="font-mono text-xs px-3 py-1 rounded-md bg-navy-900 text-gold-400">FY27E (9M Stub) – FY32E</span>
+          </div>
+
+          <div class="overflow-x-auto rounded-xl border border-cardborder">
+            <table class="w-full text-right border-collapse font-mono text-xs sm:text-sm">
+              <thead>
+                <tr class="bg-navy-900 text-white">
+                  <th class="py-3 px-4 text-left">Line Item ($M)</th>
+                  <th class="py-3 px-3">FY27E (9M)</th>
+                  <th class="py-3 px-3">FY28E</th>
+                  <th class="py-3 px-3">FY29E</th>
+                  <th class="py-3 px-3">FY30E</th>
+                  <th class="py-3 px-3">FY31E</th>
+                  <th class="py-3 px-3 text-gold-400">FY32E</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-cardborder bg-white">
+                <tr>
+                  <td class="py-2.5 px-4 text-left font-sans font-medium text-navy-900">Normalized Revenue</td>
+                  <td class="py-2.5 px-3">$58,789</td>
+                  <td class="py-2.5 px-3">$90,636</td>
+                  <td class="py-2.5 px-3">$105,137</td>
+                  <td class="py-2.5 px-3">$121,959</td>
+                  <td class="py-2.5 px-3">$141,473</td>
+                  <td class="py-2.5 px-3 font-semibold">$164,108</td>
+                </tr>
+                <tr class="bg-slatebg/50">
+                  <td class="py-2.5 px-4 text-left font-sans font-medium text-navy-900">Normalized EBITDA</td>
+                  <td class="py-2.5 px-3">$32,379</td>
+                  <td class="py-2.5 px-3">$49,919</td>
+                  <td class="py-2.5 px-3">$57,905</td>
+                  <td class="py-2.5 px-3">$67,170</td>
+                  <td class="py-2.5 px-3">$77,918</td>
+                  <td class="py-2.5 px-3 font-bold text-royal-700">$90,384</td>
+                </tr>
+                <tr>
+                  <td class="py-2.5 px-4 text-left font-sans font-medium text-navy-900">Operating Income (EBIT)</td>
+                  <td class="py-2.5 px-3">$13,744</td>
+                  <td class="py-2.5 px-3">$21,097</td>
+                  <td class="py-2.5 px-3">$24,472</td>
+                  <td class="py-2.5 px-3">$28,388</td>
+                  <td class="py-2.5 px-3">$32,930</td>
+                  <td class="py-2.5 px-3">$38,199</td>
+                </tr>
+                <tr class="bg-slatebg/50">
+                  <td class="py-2.5 px-4 text-left font-sans font-medium text-navy-900">Less: Taxes (21.0%)</td>
+                  <td class="py-2.5 px-3 text-slate-600">($2,886)</td>
+                  <td class="py-2.5 px-3 text-slate-600">($4,430)</td>
+                  <td class="py-2.5 px-3 text-slate-600">($5,139)</td>
+                  <td class="py-2.5 px-3 text-slate-600">($5,961)</td>
+                  <td class="py-2.5 px-3 text-slate-600">($6,915)</td>
+                  <td class="py-2.5 px-3 text-slate-600">($8,022)</td>
+                </tr>
+                <tr class="font-semibold text-navy-900">
+                  <td class="py-2.5 px-4 text-left font-sans">NOPAT</td>
+                  <td class="py-2.5 px-3">$10,858</td>
+                  <td class="py-2.5 px-3">$16,667</td>
+                  <td class="py-2.5 px-3">$19,333</td>
+                  <td class="py-2.5 px-3">$22,427</td>
+                  <td class="py-2.5 px-3">$26,015</td>
+                  <td class="py-2.5 px-3">$30,177</td>
+                </tr>
+                <tr class="bg-slatebg/50">
+                  <td class="py-2.5 px-4 text-left font-sans text-slate-700">(+) Depreciation &amp; Amortization</td>
+                  <td class="py-2.5 px-3">$18,635</td>
+                  <td class="py-2.5 px-3">$28,822</td>
+                  <td class="py-2.5 px-3">$33,433</td>
+                  <td class="py-2.5 px-3">$38,782</td>
+                  <td class="py-2.5 px-3">$44,987</td>
+                  <td class="py-2.5 px-3">$52,185</td>
+                </tr>
+                <tr>
+                  <td class="py-2.5 px-4 text-left font-sans text-slate-700">(&minus;) Change in Net Working Capital</td>
+                  <td class="py-2.5 px-3">$3,940</td>
+                  <td class="py-2.5 px-3">$443</td>
+                  <td class="py-2.5 px-3">($2,712)</td>
+                  <td class="py-2.5 px-3">($3,146)</td>
+                  <td class="py-2.5 px-3">($3,650)</td>
+                  <td class="py-2.5 px-3">($4,234)</td>
+                </tr>
+                <tr class="bg-slatebg/50">
+                  <td class="py-2.5 px-4 text-left font-sans text-slate-700">(&minus;) Capital Expenditure (Cloud/AI)</td>
+                  <td class="py-2.5 px-3 text-rose-700">($109,570)</td>
+                  <td class="py-2.5 px-3 text-rose-700">($56,621)</td>
+                  <td class="py-2.5 px-3 text-rose-700">($72,886)</td>
+                  <td class="py-2.5 px-3 text-rose-700">($84,548)</td>
+                  <td class="py-2.5 px-3 text-rose-700">($98,075)</td>
+                  <td class="py-2.5 px-3 text-rose-700">($113,767)</td>
+                </tr>
+                <tr class="bg-gold-100/70 font-bold text-navy-950">
+                  <td class="py-3 px-4 text-left font-sans">Unlevered Free Cash Flow (FCFF)</td>
+                  <td class="py-3 px-3">($76,138)</td>
+                  <td class="py-3 px-3">($10,690)</td>
+                  <td class="py-3 px-3">($22,832)</td>
+                  <td class="py-3 px-3">($26,485)</td>
+                  <td class="py-3 px-3">($30,723)</td>
+                  <td class="py-3 px-3">($35,639)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ACADEMIC PROFILE & CERTIFICATIONS ==================== -->
+  <section id="education" class="py-16 sm:py-24 bg-white border-b border-cardborder reveal-section">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-12">
+        <span class="font-mono text-xs font-semibold uppercase tracking-widest text-gold-600">Credentials &amp; Scholastic Foundation</span>
+        <h2 class="mt-2 font-serif text-3xl sm:text-4xl font-bold text-navy-900">Academic Profile &amp; Certifications</h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
+        <!-- Academic Timeline (7 columns) -->
+        <div class="lg:col-span-7">
+          <h3 class="font-mono text-xs uppercase tracking-wider text-slate-500 font-semibold mb-6">Academic Qualifications</h3>
+
+          <div class="relative pl-6 sm:pl-8 border-l-2 border-cardborder space-y-7">
+            <!-- 1. Post-Graduate Program in Financial Analysis -->
+            <div class="relative">
+              <span class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-3.5 h-3.5 rounded-full bg-gold-500 ring-4 ring-white"></span>
+              <div class="rounded-xl bg-slatebg border border-cardborder p-5 hover:border-gold-500/60 transition-colors">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="font-mono text-xs font-bold text-gold-600 bg-gold-100 px-2.5 py-0.5 rounded">2025</span>
+                  <span class="font-mono text-xs text-slate-500">Bangalore, India</span>
+                </div>
+                <h4 class="mt-2 font-serif text-lg sm:text-xl font-bold text-navy-900">Post-Graduate Program in Financial Analysis</h4>
+                <p class="mt-1 text-sm font-medium text-slate-700">Imarticus Learning, Bangalore, India</p>
+              </div>
+            </div>
+
+            <!-- 2. Master of Commerce (Finance) -->
+            <div class="relative">
+              <span class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-3.5 h-3.5 rounded-full bg-navy-900 ring-4 ring-white"></span>
+              <div class="rounded-xl bg-slatebg border border-cardborder p-5 hover:border-navy-900/30 transition-colors">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="font-mono text-xs font-bold text-navy-900 bg-white border border-cardborder px-2.5 py-0.5 rounded">2021 – 2024</span>
+                  <span class="font-mono text-xs text-slate-500">Bilagi, Karnataka</span>
+                </div>
+                <h4 class="mt-2 font-serif text-lg sm:text-xl font-bold text-navy-900">Master of Commerce (Finance)</h4>
+                <p class="mt-1 text-sm font-medium text-slate-700">Rudragowda Patil Government First Grade College, Bilagi, Karnataka</p>
+              </div>
+            </div>
+
+            <!-- 3. Bachelor of Commerce (B.Com) -->
+            <div class="relative">
+              <span class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-3.5 h-3.5 rounded-full bg-navy-900 ring-4 ring-white"></span>
+              <div class="rounded-xl bg-slatebg border border-cardborder p-5 hover:border-navy-900/30 transition-colors">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="font-mono text-xs font-bold text-navy-900 bg-white border border-cardborder px-2.5 py-0.5 rounded">2018 – 2021</span>
+                  <span class="font-mono text-xs text-slate-500">Bilagi, Karnataka</span>
+                </div>
+                <h4 class="mt-2 font-serif text-lg sm:text-xl font-bold text-navy-900">Bachelor of Commerce (B.Com)</h4>
+                <p class="mt-1 text-sm font-medium text-slate-700">Rudragowda Patil Government First Grade College, Bilagi, Karnataka</p>
+              </div>
+            </div>
+
+            <!-- 4. Pre-University Course (PUC) -->
+            <div class="relative">
+              <span class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-3 h-3 rounded-full bg-slate-400 ring-4 ring-white"></span>
+              <div class="rounded-xl bg-slatebg border border-cardborder p-4 sm:p-5">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="font-mono text-xs font-semibold text-slate-700 bg-white border border-cardborder px-2.5 py-0.5 rounded">2016 – 2018</span>
+                  <span class="font-mono text-xs text-slate-500">Bilagi, Karnataka</span>
+                </div>
+                <h4 class="mt-2 font-serif text-base sm:text-lg font-bold text-navy-900">Pre-University Course (PUC)</h4>
+                <p class="mt-1 text-sm text-slate-600">Sir M.V College, Bilagi, Karnataka</p>
+              </div>
+            </div>
+
+            <!-- 5. SSLC (Class X) -->
+            <div class="relative">
+              <span class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-3 h-3 rounded-full bg-slate-400 ring-4 ring-white"></span>
+              <div class="rounded-xl bg-slatebg border border-cardborder p-4 sm:p-5">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="font-mono text-xs font-semibold text-slate-700 bg-white border border-cardborder px-2.5 py-0.5 rounded">2015</span>
+                  <span class="font-mono text-xs text-slate-500">Bilagi, Karnataka</span>
+                </div>
+                <h4 class="mt-2 font-serif text-base sm:text-lg font-bold text-navy-900">SSLC (Class X)</h4>
+                <p class="mt-1 text-sm text-slate-600">Sri Shedeshwer High School and College, Bilagi, Karnataka</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certifications & Leadership Column (5 columns) -->
+        <div class="lg:col-span-5 space-y-8">
+          <!-- Additional Certifications -->
+          <div>
+            <h3 class="font-mono text-xs uppercase tracking-wider text-slate-500 font-semibold mb-6">Additional Certifications</h3>
+            <div class="space-y-4">
+              <!-- Cert 1 -->
+              <div class="rounded-xl bg-navy-900 text-white p-6 shadow-institutional border border-navy-800">
+                <div class="flex items-start justify-between gap-3">
+                  <div class="w-10 h-10 rounded-lg bg-navy-800 border border-gold-500/40 flex items-center justify-center text-gold-400 shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 01-1.043 3.296 3.745 3.745 0 01-3.296 1.043A3.745 3.745 0 0112 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 01-3.296-1.043 3.745 3.745 0 01-1.043-3.296A3.745 3.745 0 013 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 011.043-3.296 3.746 3.746 0 013.296-1.043A3.746 3.746 0 0112 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 013.296 1.043 3.746 3.746 0 011.043 3.296A3.745 3.745 0 0121 12z" />
+                    </svg>
+                  </div>
+                  <span class="font-mono text-[11px] uppercase tracking-wider text-gold-400">Verified Credential</span>
+                </div>
+                <h4 class="mt-4 font-serif text-lg font-bold text-white">Post Graduate Program in Financial Analysis</h4>
+                <p class="mt-1 text-xs sm:text-sm text-slate-300">Imarticus Learning, Bangalore, Karnataka</p>
+              </div>
+
+              <!-- Cert 2 -->
+              <div class="rounded-xl bg-slatebg border border-cardborder p-6 shadow-institutional">
+                <div class="flex items-start justify-between gap-3">
+                  <div class="w-10 h-10 rounded-lg bg-white border border-cardborder flex items-center justify-center text-royal-600 shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 21v-8.25M15.75 21v-8.25M8.25 21v-8.25M3 9l9-6 9 6m-1.5 12V10.332A48.36 48.36 0 0012 9.75c-2.551 0-5.056.2-7.5.582V21M3 21h18M12 6.75h.008v.008H12V6.75z" />
+                    </svg>
+                  </div>
+                  <span class="font-mono text-[11px] uppercase tracking-wider text-royal-600 font-semibold">Banking &amp; Finance</span>
+                </div>
+                <h4 class="mt-4 font-serif text-lg font-bold text-navy-900">Certificate in BFSI</h4>
+                <p class="mt-1 text-xs sm:text-sm text-slate-600">Deshpande Skilling, Hubballi, Karnataka</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Leadership & Extracurricular Impact -->
+          <div id="leadership">
+            <h3 class="font-mono text-xs uppercase tracking-wider text-slate-500 font-semibold mb-4">Leadership &amp; Extracurricular Impact</h3>
+            <div class="rounded-xl bg-slatebg border border-cardborder p-6 space-y-5">
+              <div>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-mono text-[11px] font-semibold uppercase tracking-wider text-gold-600">Team Leadership</span>
+                  <span class="font-mono text-[11px] text-slate-500">NSS Program</span>
+                </div>
+                <h4 class="mt-1 font-serif text-base sm:text-lg font-bold text-navy-900">
+                  Team Coordinator — 7-Day Rural Development Camp
+                </h4>
+                <p class="mt-1.5 text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  Led a team of 10 students under the National Service Scheme (NSS) in executing structured social awareness initiatives covering health, cleanliness, and construction awareness.
+                </p>
+              </div>
+
+              <div class="pt-4 border-t border-cardborder">
+                <span class="font-mono text-[11px] font-semibold uppercase tracking-wider text-royal-600">Community Execution</span>
+                <h4 class="mt-1 font-serif text-base sm:text-lg font-bold text-navy-900">
+                  NSS Special Camp Volunteer
+                </h4>
+                <p class="mt-1.5 text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  Organized community hygiene drives and rural health awareness programs, coordinating logistics and stakeholder outreach.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT & RECRUITER CONNECT ==================== -->
+  <section id="contact" class="py-16 sm:py-24 bg-slatebg reveal-section">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-12">
+        <span class="font-mono text-xs font-semibold uppercase tracking-widest text-gold-600">Direct Channels &amp; Inquiry</span>
+        <h2 class="mt-2 font-serif text-3xl sm:text-4xl font-bold text-navy-900">Contact &amp; Recruiter Connect</h2>
+        <p class="mt-2 text-sm sm:text-base text-slate-600 max-w-2xl">
+          Available for Investment Banking Analyst, Corporate Valuation, and Financial Analyst roles in Bangalore or across India.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Left Column: Direct Contact Cards (5 cols) -->
+        <div class="lg:col-span-5 space-y-4">
+          <!-- Email Card -->
+          <div class="rounded-xl bg-white border border-cardborder p-5 shadow-institutional flex items-center justify-between gap-4">
+            <div class="min-w-0">
+              <span class="block font-mono text-[11px] uppercase tracking-wider text-slate-400">Direct Email</span>
+              <a href="mailto:Irannakoti96@gmail.com" class="mt-1 block font-mono text-sm sm:text-base font-semibold text-navy-900 hover:text-royal-600 truncate">
+                Irannakoti96@gmail.com
+              </a>
+            </div>
+            <button
+              type="button"
+              onclick="copyToClipboard('Irannakoti96@gmail.com', 'Email address copied to clipboard')"
+              class="shrink-0 inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-slatebg hover:bg-navy-900 text-navy-900 hover:text-white border border-cardborder text-xs font-mono font-medium transition-colors cursor-pointer"
+              title="Copy Email"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 17.25v3.375c0 .621-.504 1.125-1.125 1.125h-9.75a1.125 1.125 0 01-1.125-1.125V7.875c0-.621.504-1.125 1.125-1.125H6.75a9.06 9.06 0 011.5.124m7.5 10.376h3.375c.621 0 1.125-.504 1.125-1.125V11.25c0-4.46-3.243-8.161-7.5-8.876a9.06 9.06 0 00-1.5-.124H9.375c-.621 0-1.125.504-1.125 1.125v3.5m7.5 10.375H9.375a1.125 1.125 0 01-1.125-1.125v-9.25m12 6.625v-1.875a3.375 3.375 0 00-3.375-3.375h-1.5a1.125 1.125 0 01-1.125-1.125v-1.5a3.375 3.375 0 00-3.375-3.375H9.75" />
+              </svg>
+              <span>Copy</span>
+            </button>
+          </div>
+
+          <!-- Phone Card -->
+          <div class="rounded-xl bg-white border border-cardborder p-5 shadow-institutional flex items-center justify-between gap-4">
+            <div>
+              <span class="block font-mono text-[11px] uppercase tracking-wider text-slate-400">Direct Phone</span>
+              <a href="tel:+919880265505" class="mt-1 block font-mono text-sm sm:text-base font-semibold text-navy-900 hover:text-royal-600">
+                +91 9880265505
+              </a>
+            </div>
+            <div class="flex items-center gap-2 shrink-0">
+              <a
+                href="tel:+919880265505"
+                class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-royal-50 hover:bg-royal-600 text-royal-700 hover:text-white border border-royal-600/20 text-xs font-mono font-medium transition-colors"
+              >
+                Call
+              </a>
+              <button
+                type="button"
+                onclick="copyToClipboard('+91 9880265505', 'Phone number copied to clipboard')"
+                class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-slatebg hover:bg-navy-900 text-navy-900 hover:text-white border border-cardborder text-xs font-mono font-medium transition-colors cursor-pointer"
+              >
+                Copy
+              </button>
+            </div>
+          </div>
+
+          <!-- LinkedIn Card -->
+          <div class="rounded-xl bg-white border border-cardborder p-5 shadow-institutional flex items-center justify-between gap-4">
+            <div class="min-w-0">
+              <span class="block font-mono text-[11px] uppercase tracking-wider text-slate-400">LinkedIn Profile</span>
+              <a
+                href="https://www.linkedin.com/in/iranna-koti-145175366"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="mt-1 block font-mono text-xs sm:text-sm font-semibold text-royal-600 hover:underline truncate"
+              >
+                linkedin.com/in/iranna-koti-145175366
+              </a>
+            </div>
+            <a
+              href="https://www.linkedin.com/in/iranna-koti-145175366"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="shrink-0 inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-navy-900 hover:bg-navy-800 text-gold-400 text-xs font-mono font-medium transition-colors"
+            >
+              <span>Open</span>
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+              </svg>
+            </a>
+          </div>
+
+          <!-- Location & Languages Card -->
+          <div class="rounded-xl bg-white border border-cardborder p-5 shadow-institutional grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <span class="block font-mono text-[11px] uppercase tracking-wider text-slate-400">Location &amp; Mobility</span>
+              <p class="mt-1 text-sm font-semibold text-navy-900">Bilagi, Bagalkot, Karnataka</p>
+              <p class="mt-0.5 text-xs text-emerald-700 font-medium">Open to Bangalore &amp; Relocation</p>
+            </div>
+            <div>
+              <span class="block font-mono text-[11px] uppercase tracking-wider text-slate-400">Languages</span>
+              <p class="mt-1 text-sm font-semibold text-navy-900">English &amp; Kannada</p>
+              <p class="mt-0.5 text-xs text-slate-500">Professional Working Proficiency</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Interactive Recruiter Message Form (7 cols) -->
+        <div id="recruiter-form-wrapper" class="lg:col-span-7 rounded-2xl bg-white border border-cardborder p-6 sm:p-8 shadow-institutional no-print">
+          <div class="mb-6">
+            <h3 class="font-serif text-2xl font-bold text-navy-900">Send a Direct Opportunity Inquiry</h3>
+            <p class="mt-1 text-xs sm:text-sm text-slate-600">
+              Share role details or interview availability and receive an immediate response.
+            </p>
+          </div>
+
+          <form id="recruiter-form" class="space-y-4" novalidate>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="recruiter-name" class="block text-xs font-semibold text-navy-900 mb-1.5">Your Name *</label>
+                <input
+                  type="text"
+                  id="recruiter-name"
+                  required
+                  placeholder="e.g., Ananya Sharma"
+                  class="w-full px-3.5 py-2.5 rounded-lg bg-slatebg border border-cardborder text-sm text-navy-900 focus:outline-none focus:border-royal-600 focus:bg-white transition-colors"
+                />
+              </div>
+              <div>
+                <label for="recruiter-org" class="block text-xs font-semibold text-navy-900 mb-1.5">Firm / Organization *</label>
+                <input
+                  type="text"
+                  id="recruiter-org"
+                  required
+                  placeholder="e.g., Advisory Partners / Corporate Finance"
+                  class="w-full px-3.5 py-2.5 rounded-lg bg-slatebg border border-cardborder text-sm text-navy-900 focus:outline-none focus:border-royal-600 focus:bg-white transition-colors"
+                />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="recruiter-email" class="block text-xs font-semibold text-navy-900 mb-1.5">Work Email *</label>
+                <input
+                  type="email"
+                  id="recruiter-email"
+                  required
+                  placeholder="name@company.com"
+                  class="w-full px-3.5 py-2.5 rounded-lg bg-slatebg border border-cardborder text-sm text-navy-900 focus:outline-none focus:border-royal-600 focus:bg-white transition-colors"
+                />
+              </div>
+              <div>
+                <label for="recruiter-role" class="block text-xs font-semibold text-navy-900 mb-1.5">Target Role / Focus</label>
+                <select
+                  id="recruiter-role"
+                  class="w-full px-3.5 py-2.5 rounded-lg bg-slatebg border border-cardborder text-sm text-navy-900 focus:outline-none focus:border-royal-600 focus:bg-white transition-colors"
+                >
+                  <option value="Investment Banking Analyst">Investment Banking Analyst</option>
+                  <option value="Corporate Valuation Analyst">Corporate Valuation Analyst</option>
+                  <option value="Financial Analyst / FP&amp;A">Financial Analyst / FP&amp;A</option>
+                  <option value="M&amp;A / Transaction Advisory">M&amp;A / Transaction Advisory</option>
+                  <option value="Other Finance Role">Other Finance Role</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="recruiter-message" class="block text-xs font-semibold text-navy-900 mb-1.5">Message / Role Brief *</label>
+              <textarea
+                id="recruiter-message"
+                rows="4"
+                required
+                placeholder="Hello Iranna, we reviewed your Oracle DCF valuation and financial modeling profile and would like to connect regarding..."
+                class="w-full px-3.5 py-2.5 rounded-lg bg-slatebg border border-cardborder text-sm text-navy-900 focus:outline-none focus:border-royal-600 focus:bg-white transition-colors"
+              ></textarea>
+            </div>
+
+            <p id="form-error-msg" class="hidden text-xs font-medium text-red-600">
+              Please fill in your name, organization, a valid work email, and a brief message.
+            </p>
+
+            <div class="pt-1 flex flex-wrap items-center justify-between gap-4">
+              <button
+                type="submit"
+                class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-navy-900 hover:bg-navy-800 text-gold-400 font-semibold text-sm shadow-sm transition-colors cursor-pointer"
+              >
+                <span>Submit Recruiter Inquiry</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M6 12L3.269 3.126A59.768 59.768 0 0121.485 12 59.77 59.77 0 013.27 20.876L5.999 12zm0 0h7.5" />
+                </svg>
+              </button>
+              <span class="font-mono text-[11px] text-slate-400">Direct reply via Irannakoti96@gmail.com</span>
+            </div>
+          </form>
+
+          <!-- Instant Confirmation Panel (Hidden until submitted) -->
+          <div id="recruiter-confirmation" class="hidden rounded-xl bg-slatebg border border-gold-500/50 p-6 space-y-4">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+                </svg>
+              </div>
+              <div>
+                <h4 class="font-serif text-lg font-bold text-navy-900">Inquiry Prepared &amp; Logged</h4>
+                <p id="confirmation-subtext" class="text-xs sm:text-sm text-slate-600"></p>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3 pt-2">
+              <a
+                id="mailto-launch-link"
+                href="mailto:Irannakoti96@gmail.com"
+                class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-gold-500 hover:bg-gold-400 text-navy-950 font-semibold text-xs transition-colors"
+              >
+                <span>Open in Email Client</span>
+              </a>
+              <button
+                type="button"
+                id="reset-form-btn"
+                class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-white hover:bg-slate-100 text-navy-900 border border-cardborder font-medium text-xs transition-colors cursor-pointer"
+              >
+                <span>Send Another Message</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-navy-950 text-slate-400 py-10 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <div class="w-8 h-8 rounded bg-navy-800 border border-gold-500/60 flex items-center justify-center font-serif font-bold text-gold-500 text-sm">
+          IK
+        </div>
+        <div class="text-xs">
+          <span class="text-white font-semibold tracking-wider">IRANNA KOTI</span>
+          <span class="mx-2 text-slate-600">|</span>
+          <span>Corporate Valuation &amp; Financial Analysis</span>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-6 text-xs font-mono">
+        <a href="mailto:Irannakoti96@gmail.com" class="hover:text-gold-400 transition-colors">Irannakoti96@gmail.com</a>
+        <a href="https://www.linkedin.com/in/iranna-koti-145175366" target="_blank" rel="noopener noreferrer" class="hover:text-gold-400 transition-colors">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== FLOATING TOAST NOTIFICATION ==================== -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-50 pointer-events-none flex flex-col gap-2" aria-live="polite"></div>
+
+  <!-- ==================== INTERACTIVE JAVASCRIPT ==================== -->
+  <script>
+    // 1. Live Executive Portrait Photo Loader (FileReader)
+    const portraitFrame = document.getElementById('portrait-frame');
+    const portraitFileInput = document.getElementById('portrait-file-input');
+    const loadPhotoBtn = document.getElementById('load-photo-btn');
+    const portraitPreviewImg = document.getElementById('portrait-preview-img');
+    const portraitPlaceholder = document.getElementById('portrait-placeholder');
+
+    function triggerPhotoPicker(e) {
+      if (e) e.stopPropagation();
+      if (portraitFileInput) portraitFileInput.click();
+    }
+
+    if (portraitFrame && portraitFileInput) {
+      portraitFrame.addEventListener('click', triggerPhotoPicker);
+      portraitFrame.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          triggerPhotoPicker();
+        }
+      });
+      if (loadPhotoBtn) {
+        loadPhotoBtn.addEventListener('click', triggerPhotoPicker);
+      }
+
+      portraitFileInput.addEventListener('change', (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        if (!file.type.startsWith('image/')) {
+          showToast('Please select a valid image file (PNG or JPG)');
+          return;
+        }
+        const reader = new FileReader();
+        reader.onload = (event) => {
+          portraitPreviewImg.src = event.target.result;
+          portraitPreviewImg.classList.remove('hidden');
+          portraitPlaceholder.classList.add('hidden');
+          if (loadPhotoBtn) {
+            loadPhotoBtn.querySelector('span').textContent = 'Change Photo';
+          }
+          showToast('Portrait photo loaded successfully');
+        };
+        reader.readAsDataURL(file);
+      });
+    }
+
+    // 2. Reliable Clipboard Copy Helper
+    function copyToClipboard(text, message) {
+      const tempInput = document.createElement('textarea');
+      tempInput.value = text;
+      tempInput.setAttribute('readonly', '');
+      tempInput.style.position = 'fixed';
+      tempInput.style.left = '-9999px';
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand('copy');
+        showToast(message || 'Copied to clipboard');
+      } catch (err) {
+        showToast('Unable to copy automatically');
+      }
+      document.body.removeChild(tempInput);
+    }
+
+    // 3. Custom Institutional Toast Notification
+    function showToast(message) {
+      const container = document.getElementById('toast-container');
+      const toast = document.createElement('div');
+      toast.className =
+        'pointer-events-auto flex items-center gap-2.5 px-4 py-3 rounded-xl bg-navy-900 text-white border border-gold-500/60 shadow-xl text-xs sm:text-sm font-medium transform translate-y-2 opacity-0 transition-all duration-300';
+      toast.innerHTML = `
+        <span class="w-2 h-2 rounded-full bg-gold-500 shrink-0"></span>
+        <span>${message}</span>
+      `;
+      container.appendChild(toast);
+
+      requestAnimationFrame(() => {
+        toast.classList.remove('translate-y-2', 'opacity-0');
+      });
+
+      setTimeout(() => {
+        toast.classList.add('translate-y-2', 'opacity-0');
+        setTimeout(() => toast.remove(), 300);
+      }, 2800);
+    }
+
+    // 4. Mobile Navigation Drawer Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const iconOpen = document.getElementById('menu-icon-open');
+    const iconClose = document.getElementById('menu-icon-close');
+
+    if (mobileMenuBtn && mobileMenu) {
+      mobileMenuBtn.addEventListener('click', () => {
+        const isHidden = mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden');
+        iconOpen.classList.toggle('hidden', !isHidden);
+        iconClose.classList.toggle('hidden', isHidden);
+        mobileMenuBtn.setAttribute('aria-expanded', String(isHidden));
+      });
+
+      document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+          iconOpen.classList.remove('hidden');
+          iconClose.classList.add('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+    }
+
+    // 5. Core Competencies Interactive Category Filter Tabs
+    const filterButtons = document.querySelectorAll('.comp-filter-btn');
+    const compCards = document.querySelectorAll('.comp-card');
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const selectedFilter = btn.getAttribute('data-filter');
+
+        filterButtons.forEach((b) => {
+          b.classList.remove('bg-navy-900', 'text-white', 'border-navy-900', 'shadow-sm');
+          b.classList.add('bg-white', 'text-slate-700', 'border-cardborder');
+        });
+        btn.classList.remove('bg-white', 'text-slate-700', 'border-cardborder');
+        btn.classList.add('bg-navy-900', 'text-white', 'border-navy-900', 'shadow-sm');
+
+        compCards.forEach((card) => {
+          const category = card.getAttribute('data-category');
+          if (selectedFilter === 'all' || category === selectedFilter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // 6. Oracle DCF Widget Sub-Tabs
+    const dcfTabBtns = document.querySelectorAll('.dcf-tab-btn');
+    const dcfTabPanels = document.querySelectorAll('.dcf-tab-panel');
+
+    dcfTabBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const target = btn.getAttribute('data-dcf-tab');
+        dcfTabBtns.forEach((b) => {
+          b.classList.remove('border-navy-900', 'text-navy-900');
+          b.classList.add('border-transparent', 'text-slate-500');
+        });
+        btn.classList.remove('border-transparent', 'text-slate-500');
+        btn.classList.add('border-navy-900', 'text-navy-900');
+
+        dcfTabPanels.forEach((panel) => {
+          panel.classList.toggle('hidden', panel.id !== `dcf-panel-${target}`);
+        });
+      });
+    });
+
+    // 7. Interactive Oracle Corporation DCF Engine (Exact Model Figures)
+    const ORACLE_FCFF = [-76138, -10690, -22832, -26485, -30723, -35639]; // FY27E (9M) to FY32E in $M
+    const END_YEAR_T = [0.5233, 1.5260, 2.5260, 3.5260, 4.5260, 5.5288];   // Exact XNPV year fractions from Nov 21, 2026
+    const MID_YEAR_T = [0.2603, 1.0247, 2.0247, 3.0247, 4.0247, 5.0274];
+    const GROSS_DEBT = 125337;
+    const CASH_STI = 37077;
+    const NCI = 548;
+    const DILUTED_SHARES = 3000;
+    const CMP = 225.78;
+
+    let discountingMode = 'mid'; // 'mid' or 'end'
+
+    const sliderWacc = document.getElementById('slider-wacc');
+    const sliderMult = document.getElementById('slider-mult');
+    const sliderEbitda = document.getElementById('slider-ebitda');
+    const resetDcfBtn = document.getElementById('reset-dcf-btn');
+    const discMidBtn = document.getElementById('disc-mid-btn');
+    const discEndBtn = document.getElementById('disc-end-btn');
+
+    function computeOracleValuation(wacc, exitMultiple, terminalEbitda, mode) {
+      const periods = mode === 'mid' ? MID_YEAR_T : END_YEAR_T;
+      let pvFcff = 0;
+      for (let i = 0; i < ORACLE_FCFF.length; i++) {
+        pvFcff += ORACLE_FCFF[i] / Math.pow(1 + wacc, periods[i]);
+      }
+      const terminalValue = terminalEbitda * exitMultiple;
+      // Terminal value discounted from end of FY32 (5.5288 yrs)
+      const pvTv = terminalValue / Math.pow(1 + wacc, 5.5288);
+      const enterpriseValue = pvFcff + pvTv;
+      const equityValue = enterpriseValue - GROSS_DEBT + CASH_STI - NCI;
+      const sharePrice = equityValue / DILUTED_SHARES;
+      return { pvFcff, terminalValue, pvTv, enterpriseValue, equityValue, sharePrice };
+    }
+
+    function renderOracleDCF() {
+      const centerWacc = parseFloat(sliderWacc.value) / 100;
+      const centerMult = parseFloat(sliderMult.value);
+      const termEbitda = parseFloat(sliderEbitda.value);
+
+      // Update slider readouts
+      document.getElementById('val-wacc').textContent = `${(centerWacc * 100).toFixed(2)}%`;
+      document.getElementById('val-mult').textContent = `${centerMult.toFixed(1)}x`;
+      document.getElementById('val-ebitda').textContent = `$${termEbitda.toLocaleString('en-US')}`;
+
+      // Base Case KPIs
+      const base = computeOracleValuation(centerWacc, centerMult, termEbitda, discountingMode);
+      const upsidePct = ((base.sharePrice - CMP) / CMP) * 100;
+
+      document.getElementById('kpi-price').textContent = `$${base.sharePrice.toFixed(1)}`;
+      const upsideEl = document.getElementById('kpi-upside');
+      upsideEl.textContent = `${upsidePct >= 0 ? '+' : ''}${upsidePct.toFixed(1)}% vs. $${CMP}`;
+      upsideEl.className = `text-[11px] font-mono ${upsidePct >= 0 ? 'text-emerald-400' : 'text-rose-400'}`;
+
+      document.getElementById('kpi-ev').textContent = `$${(base.enterpriseValue / 1000).toFixed(1)}B`;
+      document.getElementById('kpi-pv-fcff').textContent = `PV FCFF: -$${(Math.abs(base.pvFcff) / 1000).toFixed(1)}B`;
+      document.getElementById('kpi-eq').textContent = `$${(base.equityValue / 1000).toFixed(1)}B`;
+      document.getElementById('kpi-pv-tv').textContent = `$${(base.pvTv / 1000).toFixed(1)}B`;
+      document.getElementById('kpi-tv-raw').textContent = `TV: $${(base.terminalValue / 1000).toFixed(1)}B`;
+
+      // Build 5x5 Sensitivity Grid
+      const waccSteps = [-0.01, -0.005, 0, 0.005, 0.01];
+      const multSteps = [-4, -2, 0, 2, 4];
+
+      waccSteps.forEach((step, idx) => {
+        const wVal = Math.max(0.04, centerWacc + step);
+        const th = document.getElementById(`th-w-${idx}`);
+        if (th) th.textContent = `${(wVal * 100).toFixed(2)}%`;
+      });
+
+      const tbody = document.getElementById('dcf-matrix-body');
+      tbody.innerHTML = '';
+
+      multSteps.forEach((mStep, rIdx) => {
+        const rowMult = Math.max(4, centerMult + mStep);
+        const isCenterRow = rIdx === 2;
+        const tr = document.createElement('tr');
+        tr.className = isCenterRow ? 'bg-slatebg/60' : 'hover:bg-slatebg/40 transition-colors';
+
+        const rowHeader = document.createElement('th');
+        rowHeader.className = `py-3 px-3 text-left font-semibold border-r border-cardborder ${
+          isCenterRow ? 'bg-navy-800 text-gold-400' : 'bg-slatebg text-navy-900'
+        }`;
+        rowHeader.textContent = `${rowMult.toFixed(1)}x`;
+        tr.appendChild(rowHeader);
+
+        waccSteps.forEach((wStep, cIdx) => {
+          const colWacc = Math.max(0.04, centerWacc + wStep);
+          const isCenterCell = rIdx === 2 && cIdx === 2;
+          const res = computeOracleValuation(colWacc, rowMult, termEbitda, discountingMode);
+
+          const td = document.createElement('td');
+          td.className = 'py-3 px-3 border-r last:border-r-0 border-cardborder transition-colors ';
+
+          if (isCenterCell) {
+            td.className += 'bg-gold-100 text-navy-950 font-bold ring-1 ring-inset ring-gold-500';
+          } else if (res.sharePrice >= CMP) {
+            td.className += 'bg-emerald-50/70 text-navy-900 font-medium';
+          } else {
+            td.className += 'bg-rose-50/50 text-slate-700';
+          }
+
+          td.textContent = `$${res.sharePrice.toFixed(1)}`;
+          tr.appendChild(td);
+        });
+
+        tbody.appendChild(tr);
+      });
+    }
+
+    if (sliderWacc && sliderMult && sliderEbitda) {
+      [sliderWacc, sliderMult, sliderEbitda].forEach((s) => s.addEventListener('input', renderOracleDCF));
+
+      discMidBtn.addEventListener('click', () => {
+        discountingMode = 'mid';
+        discMidBtn.className = 'px-3 py-1.5 rounded-md bg-gold-500 text-navy-950 font-semibold transition-colors cursor-pointer';
+        discEndBtn.className = 'px-3 py-1.5 rounded-md text-slate-300 hover:text-white transition-colors cursor-pointer';
+        renderOracleDCF();
+      });
+
+      discEndBtn.addEventListener('click', () => {
+        discountingMode = 'end';
+        discEndBtn.className = 'px-3 py-1.5 rounded-md bg-gold-500 text-navy-950 font-semibold transition-colors cursor-pointer';
+        discMidBtn.className = 'px-3 py-1.5 rounded-md text-slate-300 hover:text-white transition-colors cursor-pointer';
+        renderOracleDCF();
+      });
+
+      resetDcfBtn.addEventListener('click', () => {
+        sliderWacc.value = 9.72;
+        sliderMult.value = 20;
+        sliderEbitda.value = 90384;
+        discountingMode = 'mid';
+        discMidBtn.className = 'px-3 py-1.5 rounded-md bg-gold-500 text-navy-950 font-semibold transition-colors cursor-pointer';
+        discEndBtn.className = 'px-3 py-1.5 rounded-md text-slate-300 hover:text-white transition-colors cursor-pointer';
+        renderOracleDCF();
+        showToast('Oracle DCF model reset to base case ($275.8/sh)');
+      });
+
+      renderOracleDCF();
+    }
+
+    // 8. Interactive Recruiter Message Form
+    const recruiterForm = document.getElementById('recruiter-form');
+    const recruiterConfirmation = document.getElementById('recruiter-confirmation');
+    const formErrorMsg = document.getElementById('form-error-msg');
+    const resetFormBtn = document.getElementById('reset-form-btn');
+
+    if (recruiterForm) {
+      recruiterForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        const name = document.getElementById('recruiter-name').value.trim();
+        const org = document.getElementById('recruiter-org').value.trim();
+        const email = document.getElementById('recruiter-email').value.trim();
+        const role = document.getElementById('recruiter-role').value;
+        const message = document.getElementById('recruiter-message').value.trim();
+
+        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+        if (!name || !org || !emailPattern.test(email) || !message) {
+          formErrorMsg.classList.remove('hidden');
+          return;
+        }
+
+        formErrorMsg.classList.add('hidden');
+
+        const subject = encodeURIComponent(`Opportunity Inquiry: ${role} — ${org}`);
+        const body = encodeURIComponent(
+          `Hello Iranna,\n\n${message}\n\nBest regards,\n${name}\n${org}\n${email}`
+        );
+        const mailtoLink = document.getElementById('mailto-launch-link');
+        mailtoLink.href = `mailto:Irannakoti96@gmail.com?subject=${subject}&body=${body}`;
+
+        document.getElementById('confirmation-subtext').textContent =
+          `Thank you, ${name} (${org}). Your inquiry regarding the ${role} opportunity is ready for direct dispatch to Irannakoti96@gmail.com.`;
+
+        recruiterForm.classList.add('hidden');
+        recruiterConfirmation.classList.remove('hidden');
+        showToast('Recruiter inquiry prepared');
+      });
+
+      resetFormBtn.addEventListener('click', () => {
+        recruiterForm.reset();
+        recruiterConfirmation.classList.add('hidden');
+        recruiterForm.classList.remove('hidden');
+      });
+    }
+
+    // 9. Subtle Scroll Reveal Intersection Observer
+    const revealSections = document.querySelectorAll('.reveal-section');
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.08 }
+      );
+      revealSections.forEach((section) => observer.observe(section));
+    } else {
+      revealSections.forEach((section) => section.classList.add('is-visible'));
+    }
+  </script>
+</body>
+</html>
